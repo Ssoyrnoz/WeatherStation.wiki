@@ -1,0 +1,3 @@
+Welcome to the WeatherStation wiki!
+
+To be continued...
